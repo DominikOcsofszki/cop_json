@@ -1,0 +1,23 @@
+[project]
+name = "cop_json"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Dominik Ocsofszki", email = "dominikocsofszki@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "github-copilot-sdk>=1.0.0",
+    "pydantic-settings>=2.14.1",
+    "rich>=15.0.0",
+    "typer>=0.26.7",
+]
+
+[project.scripts]
+deamon = "cop_json.deamon:main"
+ask = "cop_json.ask_deamon:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
